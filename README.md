@@ -58,8 +58,8 @@
 </div>
 
 <div align="center">
-  <a href="https://www.instagram.com/dx_yun2/">
-    <img src="https://img.shields.io/badge/Instagram-FF0069?style=for-the-badge&logo=Instagram&logoColor=white">
+  <a href="mailto:leedayun03417@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
 </div>
 
