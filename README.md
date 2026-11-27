@@ -63,11 +63,7 @@
   </a>
 </div>
 
-<br>
 
-<div align="center">
-  <h2>🥇 Algorithm Level</h2>
-</div>
 
 <div align="center">
 <!-- Solved.ac 프로필 뱃지
